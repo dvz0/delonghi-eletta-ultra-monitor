@@ -1,0 +1,32 @@
+[project]
+name = "eletta-monitor"
+version = "0.1.0"
+description = "Local monitor for a De'Longhi Eletta Ultra (My Coffee Lounge)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "aiohttp>=3.10.0",
+  "websockets>=13.0",
+  "python-dotenv>=1.0.0",
+  "pydantic-settings>=2.6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+eletta-monitor = "app.main:run"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
