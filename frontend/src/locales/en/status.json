@@ -1,0 +1,9 @@
+{
+  "Idle": "Idle",
+  "IdleExecution": "Idle",
+  "Initialization": "Initializing",
+  "Inicialización": "Initializing",
+  "Standby": "Standby",
+  "Ready": "Ready",
+  "Brewing": "Brewing"
+}
